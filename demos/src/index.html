@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>react pure in action</title>
+  </head>
+  <body>
+    <!--- Target container -->
+    <div id="root"></div>
+    <div id="react-container"></div>
+
+    <!-- React library and ReactDom -->
+    <script src="https://unpkg.com/react@15.4.2/dist/react.js"></script>
+    <script src="https://unpkg.com/react-dom@15.4.2/dist/react-dom.js"></script>
+
+    <!--Adding Babel transpiler -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-core/5.8.29/browser.js"></script>
+    <!-- Note importante: Primero se debe cargar React antes de cargar JavaScript -->
+
+    <!-- without Babel this is for default -->
+    <!-- <script src="index.js" type="text/javascript">
+      // Pure React and JavaScript code goes here
+    </script> -->
+
+    <!-- With Babel custom index. js-->
+    <script type="text/babel">
+      // Here goes all necessary js code 
+
+    </script>
+  </body>
+</html>
